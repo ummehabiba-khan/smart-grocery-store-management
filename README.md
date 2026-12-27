@@ -188,6 +188,6 @@ These cases were executed by running the actual program with the listed terminal
 
 ---
 
-**Author:** Muzammal Ali  
-**GitHub:** [muzammalali08765](https://github.com/muzammalali08765)  
-**Repository:** [smart-grocery-store-management](https://github.com/muzammalali08765/smart-grocery-store-management)
+**Author:** Ummehabiba 
+**GitHub:** [ummehabiba-khan](https://github.com/ummehabiba-khan)  
+**Repository:** [smart-grocery-store-management](https://github.com/ummehabiba-khan/smart-grocery-store-management)
